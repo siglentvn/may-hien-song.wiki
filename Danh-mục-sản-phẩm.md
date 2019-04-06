@@ -1,0 +1,5 @@
+[Máy hiện sóng](http://siglent.com.vn/danh-muc/may-hien-song/)
+[Bộ nguồn một chiều DC](http://siglent.com.vn/danh-muc/bo-nguon-dc/)
+[Máy phát xung](http://siglent.com.vn/danh-muc/may-phat-xung/)
+[Máy phân tích phổ](http://siglent.com.vn/danh-muc/may-phan-tich-pho-2/)
+[Đồng hồ vạn năng để bàn](http://siglent.com.vn/danh-muc/dong-ho-van-nang-de-ban-2/)
